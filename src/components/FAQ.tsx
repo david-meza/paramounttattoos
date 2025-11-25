@@ -40,7 +40,7 @@ const FAQ: React.FC = () => {
     const faqs: FAQData[] = [
         {
             question: "How do I book an appointment?",
-            answer: "Bookings are currently handled through my booking link. If bookings are closed, please check my Instagram @alpha.paramounttattoos for updates on when my books will reopen."
+            answer: "The easiest way to book an appointment is to text (984) 323-9958. If I am not available, please leave a message and I will get back to you as soon as possible."
         },
         {
             question: "What is your deposit policy?",

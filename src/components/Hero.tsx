@@ -30,8 +30,7 @@ const Hero: React.FC = () => {
                     ARTISTRY IN <br />PERMANENCE
                 </h1>
                 <p className="text-zinc-400 text-lg md:text-xl max-w-2xl mx-auto mb-4 font-light">
-                    Specializing in fine line work and tiny tattoos. Creating delicate, precise,
-                    and intricate designs that flow naturally with the body.
+                    Tattoo artist specializing in hyper-realistic black-and-gray work, full-sleeve storytelling, and dramatic portraiture.
                 </p>
                 <p className="text-amber-500 text-base md:text-lg mb-10 font-medium">
                     💎 Offering the best client experience

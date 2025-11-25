@@ -1,6 +1,6 @@
 # Paramount Tattoo - Tattoo Artist Portfolio
 
-A modern, mobile-responsive portfolio website for a fine line and tiny tattoo artist. Built with React, TypeScript, Vite, and Tailwind CSS.
+A modern, mobile-responsive portfolio website for a tattoo artist specializing in hyper-realistic black-and-gray work, full-sleeve storytelling, and dramatic portraiture. Built with React, TypeScript, Vite, and Tailwind CSS.
 
 ## Features
 

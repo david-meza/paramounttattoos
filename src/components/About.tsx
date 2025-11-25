@@ -19,16 +19,16 @@ const About: React.FC = () => {
 
                     <div>
                         <h2 className="text-3xl md:text-5xl font-bold text-white mb-6">THE ARTIST</h2>
-                        <h3 className="text-xl text-amber-500 mb-6 font-medium">Fine Line & Tiny Tattoos Specialist</h3>
+                        <h3 className="text-xl text-amber-500 mb-6 font-medium">Hyper-Realistic Black-and-Gray Specialist</h3>
                         <p className="text-zinc-400 mb-6 leading-relaxed">
-                            Welcome. I am the artist behind Paramount Tattoo, specializing in "Original Fine Line Work"
-                            and "Tiny Tats". My passion lies in creating delicate, precise, and intricate designs that
-                            flow naturally with the body.
+                            Welcome. I am the artist behind Paramount Tattoo, specializing in hyper-realistic black-and-gray work,
+                            full-sleeve storytelling compositions, and dramatic portraiture. My passion lies in creating
+                            immersive, narrative-driven pieces that transform the body into a canvas of dramatic artistry.
                         </p>
                         <p className="text-zinc-400 mb-8 leading-relaxed">
-                            I believe that every tattoo, no matter how small, deserves the utmost attention to detail.
-                            Whether it's your first tattoo or an addition to your collection, I strive to provide a
-                            comfortable and professional experience. I strictly adhere to the highest standards of
+                            I believe that every tattoo deserves the utmost attention to detail and artistic vision.
+                            Whether it's a full-sleeve composition, a dramatic portrait, or a meaningful piece, I strive to
+                            provide a comfortable and professional experience. I strictly adhere to the highest standards of
                             hygiene and safety, using only quality inks and single-use disposable equipment.
                         </p>
 

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 
 interface GalleryImage {
     src: string;
@@ -7,22 +7,17 @@ interface GalleryImage {
 }
 
 const images: GalleryImage[] = [
-    { src: '/images/fine_line_tattoo_flower_1763572386150.png', alt: 'Fine Line Flower', category: 'Fine Line' },
-    { src: '/images/tiny_tattoo_moon_1763572391780.png', alt: 'Tiny Moon Tattoo', category: 'Tiny' },
-    { src: '/images/fine_line_butterfly_1763572398791.png', alt: 'Butterfly Tattoo', category: 'Fine Line' },
-    { src: '/images/tiny_tattoo_moon_1763572391780.png', alt: 'Tiny Moon Tattoo', category: 'Tiny' },
-    { src: '/images/fine_line_butterfly_1763572398791.png', alt: 'Butterfly Tattoo', category: 'Fine Line' },
-    { src: '/images/fine_line_tattoo_flower_1763572386150.png', alt: 'Fine Line Flower', category: 'Fine Line' },
+    { src: '/images/photo-1.jpg', alt: 'A detailed black-and-gray full sleeve tattoo on a person’s arm featuring a dramatic depiction of a bearded mythological figure at the upper arm, surrounded by swirling clouds and lightning. Below, the forearm shows a realistic portrait of a woman with closed eyes, framed by geometric shapes and leaves.', category: 'Mythological / Realism Sleeve' },
+    { src: '/images/photo-2.jpg', alt: 'A full arm tattoo sleeve showing two realistic faces near the shoulder — one adult and one child — with cracked-stone effects. Below them is a large rose, and the lower forearm features skull imagery and multiple theatrical masks expressing different emotions.', category: 'Emotional Symbolism Sleeve' },
+    { src: '/images/photo-3.jpg', alt: 'A forearm tattoo featuring a detailed black-and-gray raven perched on a branch, with feathers and abstract rune-like symbols incorporated into the background.', category: 'Raven / Nordic Symbolism' },
+    { src: '/images/photo-4.jpg', alt: 'A full sleeve tattoo showing a woman wearing a feathered headdress with a raven resting above her head. Her face is detailed with realism and light scar-like markings. The lower arm features another raven and interwoven rune-like symbols.', category: 'Norse / Warrior Realism Sleeve' },
+    { src: '/images/photo-5.jpg', alt: 'A forearm tattoo depicting a realistic portrait of a man with a crown of thorns, shown in intense expression. Beneath the portrait is another muscular male figure reaching upward, surrounded by sharp geometric shapes.', category: 'Religious Realism / Surrealism' },
+    { src: '/images/photo-6.jpg', alt: 'A tattoo of realistic roses on someone\'s hip, with a ribbon wrapped around the flowers bearing the name “Desiree.” Soft smoke-like shading surrounds the composition.', category: 'Floral / Dedication Piece' },
+    { src: '/images/photo-7.jpg', alt: 'A tattoo of a person holding a theatrical comedy mask. Behind the mask, their real face shows a sad expression with teary eyes. Smoke-like shapes and shading frame the scene.', category: 'Drama Masks / Emotional Realism' },
+    { src: '/images/photo-8.jpg', alt: 'A lower-leg tattoo featuring a lighthouse surrounded by stormy waves and dramatic sky lighting, rendered in black and gray realism.', category: 'Lighthouse / Landscape Realism' },
 ];
 
-const categories = ['All', 'Fine Line', 'Tiny'];
-
 const Gallery: React.FC = () => {
-    const [selectedCategory, setSelectedCategory] = useState<string>('All');
-
-    const filteredImages = selectedCategory === 'All' 
-        ? images 
-        : images.filter(img => img.category === selectedCategory);
 
     return (
         <section id="portfolio" className="py-24 bg-zinc-950">
@@ -32,28 +27,11 @@ const Gallery: React.FC = () => {
                     <div className="w-20 h-1 bg-amber-500 mx-auto"></div>
                 </div>
 
-                {/* Filter Buttons */}
-                <div className="flex flex-wrap justify-center gap-2 mb-12">
-                    {categories.map((category) => (
-                        <button
-                            key={category}
-                            onClick={() => setSelectedCategory(category)}
-                            className={`px-4 py-2 text-sm uppercase tracking-wider border transition-all duration-300 ${
-                                selectedCategory === category 
-                                    ? 'bg-amber-500 border-amber-500 text-black font-bold' 
-                                    : 'border-zinc-800 text-zinc-400 hover:border-zinc-600 hover:text-white'
-                            }`}
-                        >
-                            {category}
-                        </button>
-                    ))}
-                </div>
-
                 {/* Grid */}
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    {filteredImages.map((img, index) => (
-                        <div 
-                            key={`${img.src}-${index}`} 
+                    {images.map((img, index) => (
+                        <div
+                            key={`${img.src}-${index}`}
                             className="group relative aspect-square overflow-hidden bg-zinc-900 cursor-pointer"
                         >
                             <img
@@ -68,7 +46,6 @@ const Gallery: React.FC = () => {
                                         {img.category}
                                     </span>
                                 )}
-                                <h3 className="text-white text-xl font-bold">{img.alt}</h3>
                             </div>
                         </div>
                     ))}
