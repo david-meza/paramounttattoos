@@ -1,5 +1,5 @@
+import { Calendar, Clock, DollarSign, Info, Minus, Plus } from 'lucide-react';
 import React, { useState } from 'react';
-import { Plus, Minus, Info, Clock, DollarSign, Calendar } from 'lucide-react';
 
 interface FAQItemProps {
     question: string;
@@ -10,17 +10,17 @@ const FAQItem: React.FC<FAQItemProps> = ({ question, answer }) => {
     const [isOpen, setIsOpen] = useState<boolean>(false);
 
     return (
-        <div className="bg-zinc-900 border border-zinc-800 p-6 rounded-none hover:border-amber-500/50 transition-colors">
+        <div className="bg-zinc-900 border border-zinc-800 p-6 rounded-none hover:border-accent-500/50 transition-colors">
             <button
                 className="w-full flex justify-between items-center text-left focus:outline-none"
                 onClick={() => setIsOpen(!isOpen)}
                 aria-expanded={isOpen}
             >
                 <h3 className="text-lg font-bold text-white flex items-center">
-                    <Info size={16} className="text-amber-500 mr-2" />
+                    <Info size={16} className="text-accent-500 mr-2" />
                     {question}
                 </h3>
-                <span className="text-amber-500 ml-4">
+                <span className="text-accent-500 ml-4">
                     {isOpen ? <Minus size={20} /> : <Plus size={20} />}
                 </span>
             </button>
@@ -76,17 +76,17 @@ const FAQ: React.FC = () => {
 
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12">
                     <div className="flex flex-col items-center text-center p-6 bg-zinc-900 border border-zinc-800">
-                        <Clock className="text-amber-500 mb-4" size={32} />
+                        <Clock className="text-accent-500 mb-4" size={32} />
                         <h4 className="text-white font-bold mb-2">Hours</h4>
                         <p className="text-zinc-400 text-sm">By Appointment Only</p>
                     </div>
                     <div className="flex flex-col items-center text-center p-6 bg-zinc-900 border border-zinc-800">
-                        <DollarSign className="text-amber-500 mb-4" size={32} />
+                        <DollarSign className="text-accent-500 mb-4" size={32} />
                         <h4 className="text-white font-bold mb-2">Rates</h4>
                         <p className="text-zinc-400 text-sm">Deposit Required<br/>Varies by Design</p>
                     </div>
                     <div className="flex flex-col items-center text-center p-6 bg-zinc-900 border border-zinc-800">
-                        <Calendar className="text-amber-500 mb-4" size={32} />
+                        <Calendar className="text-accent-500 mb-4" size={32} />
                         <h4 className="text-white font-bold mb-2">Booking</h4>
                         <p className="text-zinc-400 text-sm">Text for Availability</p>
                     </div>

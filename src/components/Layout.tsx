@@ -1,5 +1,5 @@
-import React, { useState, useEffect, ReactNode } from 'react';
-import { Menu, X, Instagram, Mail, Facebook, MessageSquare } from 'lucide-react';
+import { Facebook, Instagram, Mail, Menu, MessageSquare, X } from 'lucide-react';
+import React, { ReactNode, useEffect, useState } from 'react';
 
 interface LayoutProps {
     children: ReactNode;
@@ -49,7 +49,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
     }, []);
 
     return (
-        <div className="bg-zinc-950 min-h-screen text-zinc-200 font-sans selection:bg-amber-500 selection:text-black">
+        <div className="bg-zinc-950 min-h-screen text-zinc-200 font-sans selection:bg-accent-500 selection:text-black">
             <nav className="fixed w-full z-50 bg-zinc-950/90 backdrop-blur-md border-b border-zinc-800">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="flex items-center justify-between h-20">
@@ -77,7 +77,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                                         onClick={() => scrollToSection(link.id)}
                                         className={`px-3 py-2 text-sm font-medium transition-colors duration-300 ${
                                             activeSection === link.id
-                                                ? 'text-amber-500'
+                                                ? 'text-accent-500'
                                                 : 'text-zinc-300 hover:text-white'
                                         }`}
                                     >
@@ -137,7 +137,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                             href="https://instagram.com/elalphatatts"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="text-zinc-500 hover:text-amber-500 transition-colors"
+                            className="text-zinc-500 hover:text-accent-500 transition-colors"
                             aria-label="Instagram"
                         >
                             <Instagram size={20} />
@@ -146,7 +146,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                             href="https://www.threads.com/@elalphatatts"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="text-zinc-500 hover:text-amber-500 transition-colors"
+                            className="text-zinc-500 hover:text-accent-500 transition-colors"
                             aria-label="Threads"
                         >
                             <MessageSquare size={20} />
@@ -155,14 +155,14 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                             href="https://www.facebook.com/nicolas.meza.3158/"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="text-zinc-500 hover:text-amber-500 transition-colors"
+                            className="text-zinc-500 hover:text-accent-500 transition-colors"
                             aria-label="Facebook"
                         >
                             <Facebook size={20} />
                         </a>
                         <a
                             href="mailto:contact@paramounttattoos.com"
-                            className="text-zinc-500 hover:text-amber-500 transition-colors"
+                            className="text-zinc-500 hover:text-accent-500 transition-colors"
                             aria-label="Email"
                         >
                             <Mail size={20} />

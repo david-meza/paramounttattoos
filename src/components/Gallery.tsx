@@ -76,7 +76,7 @@ const Gallery: React.FC = () => {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="text-center mb-12">
                     <h2 className="text-3xl md:text-5xl font-bold text-white mb-4">SELECTED WORK</h2>
-                    <div className="w-20 h-1 bg-amber-500 mx-auto"></div>
+                    <div className="w-20 h-1 bg-accent-500 mx-auto"></div>
                 </div>
 
                 {/* Grid */}
@@ -95,7 +95,7 @@ const Gallery: React.FC = () => {
                             />
                             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
                                 {img.category && (
-                                    <span className="text-amber-500 text-xs uppercase tracking-wider font-bold mb-1">
+                                    <span className="text-accent-500 text-xs uppercase tracking-wider font-bold mb-1">
                                         {img.category}
                                     </span>
                                 )}
@@ -113,7 +113,7 @@ const Gallery: React.FC = () => {
                         {/* Close Button */}
                         <button
                             onClick={closeModal}
-                            className="absolute top-4 right-4 text-white hover:text-amber-500 transition-colors z-10 p-2"
+                            className="absolute top-4 right-4 text-white hover:text-accent-500 transition-colors z-10 p-2"
                             aria-label="Close"
                         >
                             <X size={32} />
@@ -125,7 +125,7 @@ const Gallery: React.FC = () => {
                                 e.stopPropagation();
                                 goToPrevious();
                             }}
-                            className="absolute left-4 top-1/2 -translate-y-1/2 text-white hover:text-amber-500 transition-colors z-10 p-3 bg-black/50 hover:bg-black/70 rounded-full"
+                            className="absolute left-4 top-1/2 -translate-y-1/2 text-white hover:text-accent-500 transition-colors z-10 p-3 bg-black/50 hover:bg-black/70 rounded-full"
                             aria-label="Previous image"
                         >
                             <ChevronLeft size={32} />
@@ -137,7 +137,7 @@ const Gallery: React.FC = () => {
                                 e.stopPropagation();
                                 goToNext();
                             }}
-                            className="absolute right-4 top-1/2 -translate-y-1/2 text-white hover:text-amber-500 transition-colors z-10 p-3 bg-black/50 hover:bg-black/70 rounded-full"
+                            className="absolute right-4 top-1/2 -translate-y-1/2 text-white hover:text-accent-500 transition-colors z-10 p-3 bg-black/50 hover:bg-black/70 rounded-full"
                             aria-label="Next image"
                         >
                             <ChevronRight size={32} />
@@ -157,7 +157,7 @@ const Gallery: React.FC = () => {
                             {/* Image Info */}
                             <div className="mt-4 text-center max-w-2xl">
                                 {currentImage.category && (
-                                    <p className="text-amber-500 text-sm uppercase tracking-wider font-bold mb-2">
+                                    <p className="text-accent-500 text-sm uppercase tracking-wider font-bold mb-2">
                                         {currentImage.category}
                                     </p>
                                 )}
@@ -177,7 +177,7 @@ const Gallery: React.FC = () => {
                         href="https://instagram.com/elalphatatts"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-sm uppercase tracking-widest border-b border-zinc-600 pb-1 text-zinc-400 hover:text-amber-500 hover:border-amber-500 transition-colors"
+                        className="text-sm uppercase tracking-widest border-b border-zinc-600 pb-1 text-zinc-400 hover:text-accent-500 hover:border-accent-500 transition-colors"
                     >
                         View More on Instagram
                     </a>

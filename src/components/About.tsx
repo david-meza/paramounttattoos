@@ -7,19 +7,19 @@ const About: React.FC = () => {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
                     <div className="relative">
-                        <div className="absolute -top-4 -left-4 w-24 h-24 border-t-4 border-l-4 border-amber-500"></div>
+                        <div className="absolute -top-4 -left-4 w-24 h-24 border-t-4 border-l-4 border-accent-500"></div>
                         <img
                             src="/images/artist-portrait.JPG"
                             alt="Paramount Tattoo"
                             className="relative z-10 w-full h-[600px] object-cover grayscale hover:grayscale-0 transition-all duration-500"
                             loading="lazy"
                         />
-                        <div className="absolute -bottom-4 -right-4 w-24 h-24 border-b-4 border-r-4 border-amber-500"></div>
+                        <div className="absolute -bottom-4 -right-4 w-24 h-24 border-b-4 border-r-4 border-accent-500"></div>
                     </div>
 
                     <div>
                         <h2 className="text-3xl md:text-5xl font-bold text-white mb-6">THE ARTIST</h2>
-                        <h3 className="text-xl text-amber-500 mb-6 font-medium">Hyper-Realistic Black-and-Gray Specialist</h3>
+                        <h3 className="text-xl text-accent-500 mb-6 font-medium">Hyper-Realistic Black-and-Gray Specialist</h3>
                         <p className="text-zinc-400 mb-6 leading-relaxed">
                             Welcome. I am the artist behind Paramount Tattoo, specializing in hyper-realistic black-and-gray work,
                             full-sleeve storytelling compositions, and dramatic portraiture. My passion lies in creating
@@ -34,19 +34,19 @@ const About: React.FC = () => {
 
                         <div className="grid grid-cols-2 gap-6">
                             <div className="bg-zinc-950 p-4 border border-zinc-800">
-                                <MapPin className="text-amber-500 mb-2" size={24} />
+                                <MapPin className="text-accent-500 mb-2" size={24} />
                                 <h4 className="text-white font-bold">Location</h4>
                                 <p className="text-zinc-500 text-sm">📍 Goldsboro, NC<br/>By Appointment Only</p>
                             </div>
                             <div className="bg-zinc-950 p-4 border border-zinc-800">
-                                <Instagram className="text-amber-500 mb-2" size={24} />
+                                <Instagram className="text-accent-500 mb-2" size={24} />
                                 <h4 className="text-white font-bold">Follow Me</h4>
                                 <p className="text-zinc-500 text-sm">
                                     <a
                                         href="https://instagram.com/elalphatatts"
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="hover:text-amber-500 transition-colors"
+                                        className="hover:text-accent-500 transition-colors"
                                     >
                                         @elalphatatts
                                     </a>

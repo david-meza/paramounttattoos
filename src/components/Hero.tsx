@@ -26,7 +26,7 @@ const Hero: React.FC = () => {
       </div>
 
       <div className="relative z-10 text-center px-4 max-w-4xl mx-auto mt-16">
-        <h2 className="text-amber-500 tracking-[0.3em] text-sm md:text-base mb-4 uppercase font-semibold">
+                <h2 className="text-accent-500 tracking-[0.3em] text-sm md:text-base mb-4 uppercase font-semibold">
           Tattoo & Piercing Shop • By Appointment Only
         </h2>
         <h1 className="text-5xl md:text-8xl font-bold text-white mb-6 tracking-tight">
@@ -45,7 +45,7 @@ const Hero: React.FC = () => {
           </button>
           <button
             onClick={() => scrollToSection("contact")}
-            className="px-8 py-4 border border-zinc-700 text-white hover:border-amber-500 hover:text-amber-500 transition-all duration-300"
+                        className="px-8 py-4 border border-zinc-700 text-white hover:border-accent-500 hover:text-accent-500 transition-all duration-300"
           >
             BOOK APPOINTMENT
           </button>

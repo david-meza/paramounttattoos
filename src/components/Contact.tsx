@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
 import { Mail } from 'lucide-react';
+import React, { useState } from 'react';
 
 const Contact: React.FC = () => {
     const [formStatus, setFormStatus] = useState<'idle' | 'submitting' | 'success' | 'error'>('idle');
@@ -52,8 +52,8 @@ const Contact: React.FC = () => {
     return (
         <section id="contact" className="py-24 bg-zinc-900 relative overflow-hidden">
             {/* Decorative bg elements */}
-            <div className="absolute top-0 right-0 -mr-24 -mt-24 w-96 h-96 bg-amber-500/5 rounded-full blur-3xl"></div>
-            <div className="absolute bottom-0 left-0 -ml-24 -mb-24 w-96 h-96 bg-amber-500/5 rounded-full blur-3xl"></div>
+            <div className="absolute top-0 right-0 -mr-24 -mt-24 w-96 h-96 bg-accent-500/5 rounded-full blur-3xl"></div>
+            <div className="absolute bottom-0 left-0 -ml-24 -mb-24 w-96 h-96 bg-accent-500/5 rounded-full blur-3xl"></div>
 
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
                 <div className="max-w-4xl mx-auto">
@@ -61,7 +61,7 @@ const Contact: React.FC = () => {
                         <div className="text-center mb-10">
                             <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">GET IN TOUCH</h2>
                             <div className="mb-6">
-                                <p className="text-amber-500 text-xl md:text-2xl font-bold mb-2">
+                                <p className="text-accent-500 text-xl md:text-2xl font-bold mb-2">
                                     Text (984) 323-9958 to book.
                                 </p>
                                 <p className="text-zinc-400">
@@ -79,7 +79,7 @@ const Contact: React.FC = () => {
                                     <p className="text-zinc-400 mb-4">I'll get back to you via text within 2-3 business days to discuss your tattoo idea.</p>
                                     <button
                                         onClick={() => setFormStatus('idle')}
-                                        className="mt-6 px-6 py-3 bg-amber-500 text-black font-bold hover:bg-amber-400 transition-colors"
+                                        className="mt-6 px-6 py-3 bg-accent-500 text-black font-bold hover:bg-accent-400 transition-colors"
                                     >
                                         Send Another Message
                                     </button>
@@ -93,7 +93,7 @@ const Contact: React.FC = () => {
                                     <p className="text-zinc-400 mb-4">Please try again or contact us directly.</p>
                                     <button
                                         onClick={() => setFormStatus('idle')}
-                                        className="mt-6 px-6 py-3 bg-amber-500 text-black font-bold hover:bg-amber-400 transition-colors"
+                                        className="mt-6 px-6 py-3 bg-accent-500 text-black font-bold hover:bg-accent-400 transition-colors"
                                     >
                                         Try Again
                                     </button>
@@ -109,7 +109,7 @@ const Contact: React.FC = () => {
                                                 value={formData.name}
                                                 onChange={handleInputChange}
                                                 required
-                                                className="w-full bg-zinc-900 border border-zinc-700 p-3 text-white focus:border-amber-500 focus:outline-none focus:ring-1 focus:ring-amber-500 transition-colors"
+                                                className="w-full bg-zinc-900 border border-zinc-700 p-3 text-white focus:border-accent-500 focus:outline-none focus:ring-1 focus:ring-accent-500 transition-colors"
                                                 placeholder="John Doe"
                                             />
                                         </div>
@@ -121,7 +121,7 @@ const Contact: React.FC = () => {
                                                 value={formData.email}
                                                 onChange={handleInputChange}
                                                 required
-                                                className="w-full bg-zinc-900 border border-zinc-700 p-3 text-white focus:border-amber-500 focus:outline-none focus:ring-1 focus:ring-amber-500 transition-colors"
+                                                className="w-full bg-zinc-900 border border-zinc-700 p-3 text-white focus:border-accent-500 focus:outline-none focus:ring-1 focus:ring-accent-500 transition-colors"
                                                 placeholder="john@example.com"
                                             />
                                         </div>
@@ -134,7 +134,7 @@ const Contact: React.FC = () => {
                                             name="placement"
                                             value={formData.placement}
                                             onChange={handleInputChange}
-                                            className="w-full bg-zinc-900 border border-zinc-700 p-3 text-white focus:border-amber-500 focus:outline-none focus:ring-1 focus:ring-amber-500 transition-colors"
+                                            className="w-full bg-zinc-900 border border-zinc-700 p-3 text-white focus:border-accent-500 focus:outline-none focus:ring-1 focus:ring-accent-500 transition-colors"
                                             placeholder="e.g. Left Forearm"
                                         />
                                     </div>
@@ -147,7 +147,7 @@ const Contact: React.FC = () => {
                                             onChange={handleInputChange}
                                             rows={4}
                                             required
-                                            className="w-full bg-zinc-900 border border-zinc-700 p-3 text-white focus:border-amber-500 focus:outline-none focus:ring-1 focus:ring-amber-500 transition-colors"
+                                            className="w-full bg-zinc-900 border border-zinc-700 p-3 text-white focus:border-accent-500 focus:outline-none focus:ring-1 focus:ring-accent-500 transition-colors"
                                             placeholder="Describe style, subject matter, and any specific details..."
                                         />
                                     </div>
@@ -155,7 +155,7 @@ const Contact: React.FC = () => {
                                     <button
                                         type="submit"
                                         disabled={formStatus === 'submitting'}
-                                        className="w-full bg-white text-black font-bold py-4 hover:bg-amber-500 transition-colors duration-300 disabled:opacity-50 disabled:cursor-not-allowed"
+                                        className="w-full bg-white text-black font-bold py-4 hover:bg-accent-500 transition-colors duration-300 disabled:opacity-50 disabled:cursor-not-allowed"
                                     >
                                         {formStatus === 'submitting' ? 'SENDING...' : 'SEND REQUEST'}
                                     </button>
