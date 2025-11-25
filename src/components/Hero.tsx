@@ -14,7 +14,7 @@ const Hero: React.FC = () => {
             {/* Background Image Overlay */}
             <div className="absolute inset-0 z-0">
                 <img
-                    src="/images/fine_line_tattoo_flower_1763572386150.png"
+                    src="/images/photo-5.jpg"
                     alt="Tattoo Background"
                     className="w-full h-full object-cover opacity-30 grayscale"
                     loading="eager"
