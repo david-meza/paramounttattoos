@@ -9,7 +9,7 @@ const About: React.FC = () => {
                     <div className="relative">
                         <div className="absolute -top-4 -left-4 w-24 h-24 border-t-4 border-l-4 border-amber-500"></div>
                         <img
-                            src="/images/artist_portrait_placeholder_1763572407206.png"
+                            src="/images/artist-portrait.JPG"
                             alt="Paramount Tattoo"
                             className="relative z-10 w-full h-[600px] object-cover grayscale hover:grayscale-0 transition-all duration-500"
                             loading="lazy"
@@ -32,7 +32,7 @@ const About: React.FC = () => {
                             hygiene and safety, using only quality inks and single-use disposable equipment.
                         </p>
 
-                        <div className="grid grid-cols-2 gap-6 mb-8">
+                        <div className="grid grid-cols-2 gap-6">
                             <div className="bg-zinc-950 p-4 border border-zinc-800">
                                 <MapPin className="text-amber-500 mb-2" size={24} />
                                 <h4 className="text-white font-bold">Location</h4>
@@ -52,28 +52,6 @@ const About: React.FC = () => {
                                     </a>
                                 </p>
                             </div>
-                        </div>
-                        <div className="flex gap-4">
-                            <a
-                                href="https://www.threads.com/@elalphatatts"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="flex items-center gap-2 text-zinc-400 hover:text-amber-500 transition-colors"
-                                aria-label="Threads"
-                            >
-                                <MessageSquare size={20} />
-                                <span className="text-sm">Threads</span>
-                            </a>
-                            <a
-                                href="https://www.facebook.com/nicolas.meza.3158/"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="flex items-center gap-2 text-zinc-400 hover:text-amber-500 transition-colors"
-                                aria-label="Facebook"
-                            >
-                                <Facebook size={20} />
-                                <span className="text-sm">Facebook</span>
-                            </a>
                         </div>
                     </div>
                 </div>

@@ -88,7 +88,7 @@ const FAQ: React.FC = () => {
                     <div className="flex flex-col items-center text-center p-6 bg-zinc-900 border border-zinc-800">
                         <Calendar className="text-amber-500 mb-4" size={32} />
                         <h4 className="text-white font-bold mb-2">Booking</h4>
-                        <p className="text-zinc-400 text-sm">Check Instagram<br/>For Availability</p>
+                        <p className="text-zinc-400 text-sm">Text for Availability</p>
                     </div>
                 </div>
             </div>
