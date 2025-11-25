@@ -54,7 +54,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="flex items-center justify-between h-20">
                         <div 
-                            className="flex-shrink-0 cursor-pointer flex items-center" 
+                            className="flex-shrink-0 cursor-pointer flex items-center gap-3" 
                             onClick={() => scrollToSection('hero')}
                         >
                             <img 
@@ -63,6 +63,9 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                                 className="h-12 w-12 object-contain"
                                 loading="eager"
                             />
+                            <span className="text-white font-bold text-lg sm:text-xl md:text-2xl tracking-tight">
+                                Paramount Tattoo
+                            </span>
                         </div>
                         
                         {/* Desktop Nav */}

@@ -14,7 +14,7 @@ function App() {
                 <Gallery />
                 <About />
                 <FAQ />
-                <Contact calendlyUrl="https://calendly.com/alpha-paramounttattoos/30min" />
+                <Contact />
             </Layout>
             <SpeedInsights />
         </>

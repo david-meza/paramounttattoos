@@ -7,7 +7,7 @@ A modern, mobile-responsive portfolio website for a fine line and tiny tattoo ar
 - 🎨 **Modern Design**: Dark, edgy aesthetic with elegant typography
 - 📱 **Mobile-Responsive**: Optimized for Instagram and mobile browsing
 - ⚡ **Fast Performance**: Built with Vite for lightning-fast builds
-- 📅 **Calendly Integration**: Seamless appointment booking
+- 💬 **Contact Form**: Text-based communication for appointment inquiries
 - 🖼️ **Filterable Gallery**: Showcase your work with category filters
 - ❓ **FAQ Section**: Answer common client questions
 - 🚀 **Vercel Ready**: Pre-configured for easy deployment
@@ -18,8 +18,8 @@ A modern, mobile-responsive portfolio website for a fine line and tiny tattoo ar
 - **TypeScript** - Type safety
 - **Vite** - Build tool and dev server
 - **Tailwind CSS** - Utility-first CSS framework
-- **React Calendly** - Appointment booking integration
 - **Lucide React** - Icon library
+- **Resend** - Email service for contact form
 
 ## Getting Started
 
@@ -49,12 +49,12 @@ The site will be available at `http://localhost:5173`
 
 ## Configuration
 
-### Calendly Integration
+### Email Setup
 
-1. Sign up for a [Calendly](https://calendly.com) account
-2. Create your event types
-3. Copy your Calendly URL (e.g., `https://calendly.com/your-username/30min`)
-4. Add it to your `.env` file as `VITE_CALENDLY_URL`
+1. Sign up for a [Resend](https://resend.com) account
+2. Create an API key
+3. Add it to your `.env` file as `RESEND_API_KEY`
+4. Update the recipient email in `api/send-email.ts` if needed
 
 ### Customization
 
@@ -75,7 +75,7 @@ The production build will be in the `dist` directory.
 
 1. Push your code to GitHub
 2. Import your repository in [Vercel](https://vercel.com)
-3. Add your environment variable (`VITE_CALENDLY_URL`) in Vercel's dashboard
+3. Add your environment variable (`RESEND_API_KEY`) in Vercel's dashboard
 4. Deploy!
 
 The `vercel.json` file is already configured for optimal Vercel deployment.
@@ -86,7 +86,7 @@ The `vercel.json` file is already configured for optimal Vercel deployment.
 src/
 ├── components/
 │   ├── About.tsx       # Artist bio section
-│   ├── Contact.tsx     # Contact form and Calendly integration
+│   ├── Contact.tsx     # Contact form for text-based communication
 │   ├── FAQ.tsx         # Frequently asked questions
 │   ├── Gallery.tsx     # Portfolio gallery with filters
 │   ├── Hero.tsx        # Hero section
