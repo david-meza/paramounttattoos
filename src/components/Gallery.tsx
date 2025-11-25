@@ -1,5 +1,5 @@
-import React, { useState, useEffect } from 'react';
-import { X, ChevronLeft, ChevronRight } from 'lucide-react';
+import { ChevronLeft, ChevronRight, X } from 'lucide-react';
+import React, { useEffect, useState } from 'react';
 
 interface GalleryImage {
     src: string;
@@ -16,6 +16,7 @@ const images: GalleryImage[] = [
     { src: '/images/photo-6.jpg', alt: 'A tattoo of realistic roses on someone\'s hip, with a ribbon wrapped around the flowers bearing the name "Desiree." Soft smoke-like shading surrounds the composition.', category: 'Floral / Dedication Piece' },
     { src: '/images/photo-7.jpg', alt: 'A tattoo of a person holding a theatrical comedy mask. Behind the mask, their real face shows a sad expression with teary eyes. Smoke-like shapes and shading frame the scene.', category: 'Drama Masks / Emotional Realism' },
     { src: '/images/photo-8.jpg', alt: 'A lower-leg tattoo featuring a lighthouse surrounded by stormy waves and dramatic sky lighting, rendered in black and gray realism.', category: 'Lighthouse / Landscape Realism' },
+    { src: '/images/photo-9.jpg', alt: 'A black-and-gray upper-arm tattoo featuring a realistic portrait of a woman with straight bangs, dark eye makeup, and small cross-shaped marks beneath her eyes. Below her, the design transitions into a skeletal form with a detailed skull and ribcage emerging through soft shading and smooth gradients.', category: 'Dark Realism / Portrait & Skull Composition' },
 ];
 
 const Gallery: React.FC = () => {
