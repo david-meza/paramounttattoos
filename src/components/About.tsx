@@ -1,5 +1,5 @@
+import { Instagram, MapPin } from 'lucide-react';
 import React from 'react';
-import { MapPin, Instagram, Facebook, MessageSquare } from 'lucide-react';
 
 const About: React.FC = () => {
     return (
