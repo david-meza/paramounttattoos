@@ -7,7 +7,6 @@ const Contact: React.FC = () => {
         name: '',
         email: '',
         placement: '',
-        size: '',
         description: ''
     });
 
@@ -34,7 +33,6 @@ const Contact: React.FC = () => {
                 name: '',
                 email: '',
                 placement: '',
-                size: '',
                 description: ''
             });
         } catch (error) {
@@ -62,9 +60,14 @@ const Contact: React.FC = () => {
                     <div className="bg-zinc-950 p-8 md:p-12 border border-zinc-800 shadow-2xl">
                         <div className="text-center mb-10">
                             <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">GET IN TOUCH</h2>
-                            <p className="text-zinc-400">
-                                Fill out the form below and I'll get back to you via text to discuss your tattoo idea and schedule an appointment.
-                            </p>
+                            <div className="mb-6">
+                                <p className="text-amber-500 text-xl md:text-2xl font-bold mb-2">
+                                    Text (984) 323-9958 to book.
+                                </p>
+                                <p className="text-zinc-400">
+                                    Or fill out the form below and I'll get back to you via text to discuss your tattoo idea and schedule an appointment.
+                                </p>
+                            </div>
                         </div>
 
                             {formStatus === 'success' ? (
@@ -124,29 +127,16 @@ const Contact: React.FC = () => {
                                         </div>
                                     </div>
 
-                                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                                        <div>
-                                            <label className="block text-sm font-medium text-zinc-400 mb-2">Placement</label>
-                                            <input
-                                                type="text"
-                                                name="placement"
-                                                value={formData.placement}
-                                                onChange={handleInputChange}
-                                                className="w-full bg-zinc-900 border border-zinc-700 p-3 text-white focus:border-amber-500 focus:outline-none focus:ring-1 focus:ring-amber-500 transition-colors"
-                                                placeholder="e.g. Left Forearm"
-                                            />
-                                        </div>
-                                        <div>
-                                            <label className="block text-sm font-medium text-zinc-400 mb-2">Approx. Size</label>
-                                            <input
-                                                type="text"
-                                                name="size"
-                                                value={formData.size}
-                                                onChange={handleInputChange}
-                                                className="w-full bg-zinc-900 border border-zinc-700 p-3 text-white focus:border-amber-500 focus:outline-none focus:ring-1 focus:ring-amber-500 transition-colors"
-                                                placeholder="e.g. 2x3 inches"
-                                            />
-                                        </div>
+                                    <div>
+                                        <label className="block text-sm font-medium text-zinc-400 mb-2">Placement</label>
+                                        <input
+                                            type="text"
+                                            name="placement"
+                                            value={formData.placement}
+                                            onChange={handleInputChange}
+                                            className="w-full bg-zinc-900 border border-zinc-700 p-3 text-white focus:border-amber-500 focus:outline-none focus:ring-1 focus:ring-amber-500 transition-colors"
+                                            placeholder="e.g. Left Forearm"
+                                        />
                                     </div>
 
                                     <div>
