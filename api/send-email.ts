@@ -13,7 +13,7 @@ export default async function handler(
   }
 
   try {
-    const { name, email, placement, size, description } = req.body;
+    const { name, email, placement, description } = req.body;
 
     // Validate required fields
     if (!name || !email || !description) {
@@ -30,7 +30,6 @@ export default async function handler(
         <p><strong>Name:</strong> ${name}</p>
         <p><strong>Email:</strong> ${email}</p>
         ${placement ? `<p><strong>Placement:</strong> ${placement}</p>` : ''}
-        ${size ? `<p><strong>Size:</strong> ${size}</p>` : ''}
         <p><strong>Description:</strong></p>
         <p>${description.replace(/\n/g, '<br>')}</p>
       `,

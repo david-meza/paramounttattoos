@@ -14,7 +14,7 @@ const Hero: React.FC = () => {
             {/* Background Image Overlay */}
             <div className="absolute inset-0 z-0">
                 <img
-                    src="/images/fine_line_tattoo_flower_1763572386150.png"
+                    src="/images/photo-5.jpg"
                     alt="Tattoo Background"
                     className="w-full h-full object-cover opacity-30 grayscale"
                     loading="eager"
@@ -24,14 +24,16 @@ const Hero: React.FC = () => {
 
             <div className="relative z-10 text-center px-4 max-w-4xl mx-auto mt-16">
                 <h2 className="text-amber-500 tracking-[0.3em] text-sm md:text-base mb-4 uppercase font-semibold">
-                    Original Black Micro Realism • Fine Line
+                    Tattoo & Piercing Shop • By Appointment Only
                 </h2>
                 <h1 className="text-5xl md:text-8xl font-bold text-white mb-6 tracking-tight">
                     ARTISTRY IN <br />PERMANENCE
                 </h1>
-                <p className="text-zinc-400 text-lg md:text-xl max-w-2xl mx-auto mb-10 font-light">
-                    Specializing in fine line work and tiny tattoos. Creating delicate, precise, 
-                    and intricate designs that flow naturally with the body.
+                <p className="text-zinc-400 text-lg md:text-xl max-w-2xl mx-auto mb-4 font-light">
+                    Tattoo artist specializing in hyper-realistic black-and-gray work, full-sleeve storytelling, and dramatic portraiture.
+                </p>
+                <p className="text-amber-500 text-base md:text-lg mb-10 font-medium">
+                    💎 Offering the best client experience
                 </p>
                 <div className="flex flex-col sm:flex-row justify-center gap-4">
                     <button
